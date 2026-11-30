@@ -3,7 +3,7 @@
 **Principal Engineer, Product & Technology Architect Professional**<br>
 **Ph.D. in Resilience Strategies**
 
-Here, you'll find my journey as a scientist, engineer, researcher, and technical leader!
+Here, you'll find my journey as a scientist, engineer, and technical leader!
 
 ## About Me
 
