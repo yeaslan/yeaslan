@@ -21,6 +21,15 @@ Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in I
 
 ## Tech Stack & Core Domains
 
+### Product, Systems Engineering & Architecture
+![Product Strategy](https://img.shields.io/badge/Product_Strategy_%26_Roadmapping-0F172A?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System_Design_%26_Architecture-1E293B?style=for-the-badge)
+![Technical Specs](https://img.shields.io/badge/Technical_Product_Management-334155?style=for-the-badge)
+![Data Center Architecture](https://img.shields.io/badge/Data_Center_Architecture-2F4F4F?style=for-the-badge)
+![Hardware & Compute](https://img.shields.io/badge/Hardware_%26_Compute-B22222?style=for-the-badge)
+![Nanotechnologies](https://img.shields.io/badge/Nanotechnologies-4B0082?style=for-the-badge)
+![RAG Systems](https://img.shields.io/badge/RAG_Architecture-008080?style=for-the-badge)
+
 ### GenAI, ML & Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -32,7 +41,7 @@ Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in I
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### Data Center Architecture & Infrastructure
+### Data Center Architecture & Infrastructure & Orchestration & MLOps
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
@@ -55,13 +64,6 @@ Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in I
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-### Core Focus Areas
-![Gen & Agentic AI](https://img.shields.io/badge/Gen_%26_Agentic_AI-8A2BE2?style=for-the-badge)
-![RAG Systems](https://img.shields.io/badge/RAG_Architecture-008080?style=for-the-badge)
-![Data Center Architecture](https://img.shields.io/badge/Data_Center_Architecture-2F4F4F?style=for-the-badge)
-![Hardware & Compute](https://img.shields.io/badge/Hardware_%26_Compute-B22222?style=for-the-badge)
-![Nanotechnologies](https://img.shields.io/badge/Nanotechnologies-4B0082?style=for-the-badge)
 
 ## R&D Projects
 * PaaS | Real-Time AI-Powered Model-Driven Digital Twins
