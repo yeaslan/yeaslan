@@ -10,34 +10,54 @@ Here, you'll find my journey as a scientist, engineer, and technical leader!
 Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in Istanbul
 
 - ~10 years of hands-on technical experience across AI, Technology, Information and Internet, Aerospace, and Semiconductors 
-- For the last few years, I've been leading AI/ML, Digital Twins, and Gen AI initiatives, bridging technical depth with product strategy
+- For the last few years, I've been leading Digital Twins, Gen & Agentic AI initiatives and Hardware & Compute, bridging technical depth with product strategy
 
-* 🔭 I'm currently working on AI, Digital Twin, and Agentic AI initiatives
+* 🔭 I'm currently working on Digital Twins, HW & Compute and Agentic AI initiatives
 * 🌱 Ph.D. (Dr.-Ing.) from Université Grenoble Alpes, in collaboration with STMicroelectronics & CNRS–CEA
 * 🌱 MSc, Paris Saclay & CentraleSupélec, 🏆 Ranked 13th in the world 🌍 , and the 🥇 university in France and Europe.
-* 👯 I'm looking to collaborate on Digital Twins, Edge AI, and Applied Machine Learning research
-* 🤔 I'm looking for discussions on Gen AI, RAG, and Agentic AI at scale
-* 💬 Ask me about AI/ML systems, reliability, and architectures
+* 🤔 I'm looking for discussions on AI-Native, Infrastructure (CPU-GPU-NPU-TPU-XPU) and Agentic AI at scale
+* 💬 Ask me about systems architectures , reliability, and robustness
 * 📫 How to reach me: [https://www.linkedin.com/in/emreaslan1/]
 
-## Languages and Tools:
+## Tech Stack & Core Domains
+
+### GenAI, ML & Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit_learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-1E3A8A?style=for-the-badge&logo=llama&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit_learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+
+### Data Center Architecture & Infrastructure
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### Hardware, Compute & Mathematical Modeling
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog_%2F_HDL-005A9C?style=for-the-badge)
+
+### Data Engineering & Storage
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### Core Focus Areas
+![Gen & Agentic AI](https://img.shields.io/badge/Gen_%26_Agentic_AI-8A2BE2?style=for-the-badge)
+![RAG Systems](https://img.shields.io/badge/RAG_Architecture-008080?style=for-the-badge)
+![Data Center Architecture](https://img.shields.io/badge/Data_Center_Architecture-2F4F4F?style=for-the-badge)
+![Hardware & Compute](https://img.shields.io/badge/Hardware_%26_Compute-B22222?style=for-the-badge)
+![Nanotechnologies](https://img.shields.io/badge/Nanotechnologies-4B0082?style=for-the-badge)
 
 ## R&D Projects
 * PaaS | Real-Time AI-Powered Model-Driven Digital Twins
