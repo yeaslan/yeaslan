@@ -41,6 +41,13 @@ Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in I
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
+### Accelerators, Silicon & Hardware Fabric
+![CPU Architecture](https://img.shields.io/badge/CPU_Architecture_(x86_&_ARM)-1F2937?style=for-the-badge&logo=arm&logoColor=white)
+![GPU Compute](https://img.shields.io/badge/GPU_Compute_(CUDA_&_ROCm)-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![NPU & AI Accelerators](https://img.shields.io/badge/NPU_%26_AI_Accelerators-0F766E?style=for-the-badge)
+![Hardware Fabric & Interconnects](https://img.shields.io/badge/Hardware_Fabric_(NVLink_&_PCIe)-374151?style=for-the-badge)
+![Memory Hierarchy & HBM](https://img.shields.io/badge/Memory_Hierarchy_%26_HBM-1E3A8A?style=for-the-badge)
+
 ### Data Center Architecture & Infrastructure & Orchestration & MLOps
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
