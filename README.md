@@ -30,7 +30,7 @@ Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in I
 ![Nanotechnologies](https://img.shields.io/badge/Nanotechnologies-4B0082?style=for-the-badge)
 ![RAG Systems](https://img.shields.io/badge/RAG_Architecture-008080?style=for-the-badge)
 
-### GenAI, ML & Data Science
+### GenAI, Agentic Systems & Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -49,7 +49,7 @@ Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in I
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### Hardware, Compute & Mathematical Modeling
+### Hardware, Compute & Low-Level Systems & Mathematical Modeling
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -57,7 +57,7 @@ Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in I
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![Verilog](https://img.shields.io/badge/Verilog_%2F_HDL-005A9C?style=for-the-badge)
 
-### Data Engineering & MLOps
+### Data Engineering & Storage & MLOps
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
