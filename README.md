@@ -73,18 +73,22 @@ Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in I
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## R&D Projects
+* Agentic Company & Agentic OS
 * PaaS | Real-Time AI-Powered Model-Driven Digital Twins
    * Technologies Used: Predictive AI, Generative AI, Agentic AI, Machine Learning, Edge Computing, Autonomous Decisioning, AI-Compute Infrastructure, End-to-End Data & SW Stack Architecture
 * Digital Twins | Real-time Resource Optimisation and Performance Monitoring using AI/ML 
    * Technologies Used: Machine Learning, Real-Time Data Processing, Optimization Algorithms, AI-Driven Decision Making
+* NPU/TPU-Class AI Accelerator Architecture and ST NoC (Network-on-Chip) Interconnect: Aligning Compute, Memory and Data Movement for AI Workloads
 * Statistical and ML-Driven Time-Series Forecasting (ARIMA, LSTM), Risk & Anomaly Detection, Portfolio Strategy Design, and NLP-Driven Factor Portfolio Research
    * Technologies: ML, Time-Series Forecasting, ARIMA, Anomaly Detection, Risk Modeling, Portfolio Optimisation, NLP, Sentiment Analysis, Factor Investing, Quantitative Finance
+* ASIC Product Roadmap and Requirements Definition: Translating Market and Customer Needs into Silicon Specifications
 * Machine-Learning based Defectivity Screening in Complex Environments
    * Technologies Used: Machine Learning, Data Analysis
 * Predictive AI - Forecasting Reliability of ePhase Change Memories
    * Technologies Used: Predictive AI, ML, Reliability Modeling, Anomaly Detection, Semiconductor/Memory Data Analysis
 * End-to-End Characterisation and Predictive Modeling of Device Defects at Scale
    * Technologies Used: Statistical Industrial Data Analytics, Mathematical Modeling, Reliability Engineering
+* ASIC Technology Stack Design and Design-to-Production Integration 
 * ML-Driven Cell-Aware Defect Diagnosis for SRAM Reliability
    * Technologies Used: Machine Learning, Cell-Aware Diagnosis, SRAM Reliability Analysis, Fault Localisation
 * SRAM Leakage Power Optimisation via ML/Predictive AI
@@ -103,6 +107,7 @@ Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in I
 * Agile & Waterfall Methodologies (Scrum, Sprints)
 * Digital Twins
 * AI & Data Science
+* Hardware & Compute & Orchestration
 * Data & Software Stack Architecture
 * Big Data
 * Statistical Industrial Data Analytics
