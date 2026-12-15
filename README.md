@@ -7,7 +7,7 @@ Here, you'll find my journey as a engineer, scientist, and technical leader!
 
 ## About Me
 
-Principal Product Engineer — AI, Digital Twins & Systems Reliability 🚀 in Istanbul
+Principal Product Engineer — Digital Twins & Systems Reliability & HW and Compute 🚀 in Istanbul
 
 - ~10 years of hands-on technical experience across AI, Technology, Information and Internet, Aerospace, and Semiconductors 
 - For the last few years, I've been leading Digital Twins, Gen & Agentic AI initiatives and Hardware & Compute, bridging technical depth with product strategy
