@@ -10,7 +10,7 @@ Here, you'll find my journey as a engineer, scientist, and technical leader!
 Principal Product Engineer — Digital Twins & Systems Reliability & HW and Compute 🚀 in Istanbul
 
 - ~10 years of hands-on technical experience across AI, Aerospace, Semiconductor, Technology, Information, and Internet 
-- For the last few years, I've been leading Digital Twins, Gen & Agentic AI initiatives and Hardware & Compute, bridging technical depth with product strategy
+- For the last few years, I've been working on Digital Twins, Gen & Agentic AI initiatives and Hardware & Compute, bridging technical depth with product strategy
 
 * 🔭 I'm currently working on Digital Twins, HW & Compute and Agentic AI initiatives
 * 🌱 Ph.D. (Dr.-Ing.) from Université Grenoble Alpes, in collaboration with STMicroelectronics & CNRS–CEA
